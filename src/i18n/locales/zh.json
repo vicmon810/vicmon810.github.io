@@ -1,0 +1,45 @@
+{
+  "nav": {
+    "language": "English"
+  },
+  "hero": {
+    "location": "新西兰 · 奥克兰",
+    "name": "茅朔",
+    "title": "数据科学背景，专注于数据、自动化和 AI 工具的实用系统构建。",
+    "intro": "我主要围绕 SQL、Python、工作流自动化、本地 LLM 工具和数据驱动的问题解决来做项目。我目前关注的是把混乱、重复、难维护的流程整理成清晰、可重复、可维护的系统。",
+    "cv": "下载简历",
+    "github": "GitHub",
+    "email": "邮箱"
+  },
+  "sections": {
+    "projects": "代表项目",
+    "about": "关于我",
+    "focus": "技术方向",
+    "writing": "写作"
+  },
+  "about": {
+    "p1": "我目前在奥克兰，拥有数据科学硕士背景。我的学习和项目经历结合了统计学、机器学习、软件开发和实际工作流自动化。",
+    "p2": "我感兴趣的是构建能解决真实问题的小系统，例如数据管道、自动化脚本、内部工具、报告流程，以及 AI 辅助的知识系统。",
+    "p3": "目前我正在寻找 junior 或 entry-level 的技术相关岗位，希望通过 SQL、Python、数据分析、自动化、技术支持和问题排查能力为团队创造价值。"
+  },
+  "focus": {
+    "data": {
+      "title": "数据与报告",
+      "body": "使用 SQL、Python、R 进行数据清洗、分析和报告流程构建。"
+    },
+    "automation": {
+      "title": "自动化",
+      "body": "使用脚本、GitHub Actions、Linux 和流程设计来减少重复劳动。"
+    },
+    "ai": {
+      "title": "AI 系统",
+      "body": "探索 LLM 工具、本地推理、RAG 原型、embedding 和实际 AI 工作流。"
+    }
+  },
+  "writing": {
+    "body": "之后会更新一些关于数据科学、自动化、AI 系统和软件工程的短文。"
+  },
+  "footer": {
+    "built": "使用 React、TypeScript、Vite、pnpm、Tailwind CSS、i18next 和 GitHub Pages 构建。"
+  }
+}

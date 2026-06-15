@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+@keyframes matrix-move-right {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(240%);
+  }
+}
+
+
+@keyframes welcome-fade-up {
+  0%{
+    opacity: 0;
+    transform: translateY(19px);
+    filter: blur(8px);
+  }
+
+  100%{
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+
+@keyframes cursor-particle-fade {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2) translateY(-24px);
+  }
+}
+
+
+.matrix-row {
+  
+  animation-name: matrix-move-right;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  text-shadow:
+    0 0 8px rgba(52, 211, 153, 0.65),
+    0 0 18px rgba(52, 211, 153, 0.28);
+  
+}
+
+.particle {
+  position: absolute;
+  border-radius: 9999px;
+  background: rgba(56, 189, 248, 0.75);
+  animation: float-particle 8s linear infinite;
+}
+
+
+.welcome-item{
+  opacity: 0;
+  animation-name: welcome-fade-up;
+  animation-duration: 800ms;
+  animation-timing-function: ease-out;
+  animation-fill-mode: forwards;
+}
+
+
+
+.welcome-delay-1{
+  animation-delay: 120ms;
+}
+
+.welcome-delay-2{
+  animation-delay: 420ms;
+}
+
+.welcome-delay-3{
+  animation-delay: 760ms;
+}
+
+.welcome-delay-4{
+  animation-delay: 1080ms;
+}
+
+.welcome-delay-5{
+  animation-delay: 1380ms;
+}
+
+.cursor-particle {
+  position: absolute;
+  border-radius: 9999px;
+  background: rgba(14, 165, 233, 0.75);
+  box-shadow:
+    0 0 8px rgba(14, 165, 233, 0.65),
+    0 0 18px rgba(14, 165, 233, 0.28);
+  animation-name: cursor-particle-fade;
+  animation-timing-function: ease-out;
+  animation-fill-mode: forwards;
+}
+
+.dark .cursor-particle {
+  background: rgba(52, 211, 153, 0.85);
+  box-shadow:
+    0 0 8px rgba(52, 211, 153, 0.72),
+    0 0 18px rgba(52, 211, 153, 0.32);
+}
