@@ -5,7 +5,7 @@
     "hero":{
         "location": "Auckland, New Zealand",
         "name": "Kris Mao",
-        "title":"Data Science graduat building practical system with data, automation, and AI tools.",
+        "title":"Data Science graduate building practical system with data, automation, and AI tools.",
         "intro": "I build small, useful systems around SQL, Python, workflow automation, local LLM tools, and data-driven problem solving. My current focus is turning messy workflows into clear, repeatable, and maintainable systems.",
         "cv": "Download CV",
         "github": "GitHub",
